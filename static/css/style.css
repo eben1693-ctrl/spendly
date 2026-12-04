@@ -482,8 +482,7 @@ a { color: inherit; text-decoration: none; }
 /* ------------------------------------------------------------------ */
 
 .legal-section {
-    padding: 4rem 2rem;
-    background: var(--paper);
+    padding: 4rem 2rem 5rem;
 }
 
 .legal-container {
@@ -493,46 +492,56 @@ a { color: inherit; text-decoration: none; }
 
 .legal-header {
     text-align: center;
-    margin-bottom: 2rem;
+    margin-bottom: 2.5rem;
 }
 
 .legal-title {
     font-family: var(--font-display);
-    font-size: 2.5rem;
-    font-weight: 400;
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
     color: var(--ink);
+    margin-bottom: 0.75rem;
 }
 
 .legal-updated {
-    font-size: 0.85rem;
+    font-size: 0.9rem;
     color: var(--ink-muted);
-    margin-top: 0.5rem;
 }
 
 .legal-card {
     background: var(--paper-card);
     border: 1px solid var(--border);
-    border-radius: var(--radius-lg);
+    border-radius: var(--radius-md);
     padding: 2.5rem;
-    color: var(--ink-soft);
+    font-size: 0.95rem;
+    color: var(--ink-muted);
     line-height: 1.7;
 }
 
 .legal-card h2 {
     font-family: var(--font-display);
-    font-size: 1.35rem;
-    font-weight: 400;
+    font-size: 1.3rem;
     color: var(--ink);
-    margin: 2rem 0 0.6rem;
+    margin: 2.25rem 0 0.75rem;
+    padding-top: 1.75rem;
+    border-top: 1px solid var(--border-soft);
 }
 
 .legal-card p { margin-bottom: 0.9rem; }
 
-.legal-card ul {
-    margin: 0 0 0.9rem 1.25rem;
+.legal-card ul { margin: 0 0 0.9rem 1.25rem; }
+
+.legal-card li { margin-bottom: 0.4rem; }
+
+.legal-card li::marker { color: var(--accent); }
+
+.legal-card a {
+    color: var(--accent);
+    font-weight: 500;
 }
 
-.legal-card li { margin-bottom: 0.35rem; }
+.legal-card a:hover { text-decoration: underline; }
 
 /* ------------------------------------------------------------------ */
 /* Footer                                                              */
@@ -601,4 +610,6 @@ a { color: inherit; text-decoration: none; }
 @media (max-width: 600px) {
     .nav-links a:not(.nav-cta) { display: none; }
     .hero { padding: 3rem 1rem 2rem; }
+    .legal-section { padding: 2.5rem 1rem 3rem; }
+    .legal-card { padding: 1.5rem; }
 }
